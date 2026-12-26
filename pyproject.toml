@@ -1,0 +1,8 @@
+[project]
+name = "log-archive-cleaner"
+version = "0.1.0"
+description = "CLI automation tool to archive stale log files into dated zip bundles and emit a JSON audit report."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
